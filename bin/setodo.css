@@ -1,0 +1,334 @@
+/* setodo.css - Theme: Cozy Dark Mode (Rounded & Consistent) */
+
+.root {
+    -fx-font-family: 'Segoe UI', 'Open Sans', sans-serif;
+    -fx-background-color: #23252F; /* Deep Slate Background */
+}
+
+/* --- HEADER LABEL --- */
+.header-label {
+    -fx-text-fill: #9CA3AF; /* Muted Grey */
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 8 5;
+}
+
+/* --- GLOBAL INPUT STYLES (Rounded) --- */
+.search-box, .text-field, .text-area, .combo-box {
+    -fx-background-color: #2F3242; /* Lighter Slate */
+    -fx-text-fill: #F4F6F8; /* Soft White Text */
+    -fx-prompt-text-fill: #6B7280;
+    -fx-background-radius: 10; /* Unified Roundness */
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+    -fx-padding: 8 12;
+}
+
+.search-box:focused, .text-field:focused, .text-area:focused, .combo-box:focused {
+    -fx-background-color: #373A4D;
+    -fx-border-color: #E09F3E; /* Amber Glow */
+    -fx-border-width: 1;
+}
+
+/* Fix TextArea content scrolling color */
+.text-area .content {
+    -fx-background-color: transparent; 
+}
+.text-area .viewport {
+    -fx-background-color: transparent;
+}
+
+/* --- COMBO BOX --- */
+.combo-box {
+    -fx-padding: 4 8; /* Adjust padding for height */
+}
+.combo-box .list-cell {
+    -fx-text-fill: #F4F6F8; 
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #2F3242;
+    -fx-border-color: #374151;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 1);
+}
+.combo-box-popup .list-cell {
+    -fx-text-fill: #F4F6F8;
+    -fx-padding: 8 12;
+    -fx-background-color: transparent;
+}
+.combo-box-popup .list-cell:filled:hover, 
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #373A4D; 
+    -fx-text-fill: #E09F3E;
+}
+
+/* --- DATE PICKER (Total Dark Mode Overhaul) --- */
+.date-picker {
+    -fx-background-color: transparent; /* Remove container bg */
+    -fx-background-radius: 10;
+}
+.date-picker .text-field {
+    -fx-background-color: #2F3242;
+    -fx-text-fill: #F4F6F8;
+    -fx-background-radius: 10 0 0 10; /* Round left only */
+    -fx-border-width: 0;
+}
+.date-picker .arrow-button {
+    -fx-background-color: #E09F3E;
+    -fx-background-radius: 0 10 10 0; /* Round right only */
+}
+.date-picker .arrow-button .arrow {
+    -fx-background-color: #23252F; /* Dark arrow icon */
+}
+
+/* Popup Calendar Styling */
+.date-picker-popup {
+    -fx-background-color: #2F3242;
+    -fx-border-color: #374151;
+}
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #2F3242;
+}
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #F4F6F8;
+    -fx-font-weight: bold;
+}
+.date-picker-popup .spinner .button .left-arrow, 
+.date-picker-popup .spinner .button .right-arrow {
+    -fx-background-color: #F4F6F8;
+}
+.date-picker-popup .day-cell {
+    -fx-background-color: #2F3242;
+    -fx-text-fill: #F4F6F8;
+    -fx-border-color: transparent;
+}
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #373A4D;
+}
+.date-picker-popup .selected {
+    -fx-background-color: #E09F3E;
+    -fx-text-fill: #23252F;
+    -fx-font-weight: bold;
+}
+.date-picker-popup .day-name-cell {
+    -fx-text-fill: #9CA3AF;
+}
+
+/* --- BUTTONS (Global Rounded) --- */
+.button {
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+/* Primary Add Button */
+.add-btn {
+    -fx-background-color: #E09F3E; /* Warm Amber */
+    -fx-text-fill: #23252F; 
+    -fx-font-size: 18px;
+    -fx-effect: dropshadow(three-pass-box, rgba(224, 159, 62, 0.3), 10, 0, 0, 4);
+}
+.add-btn:hover {
+    -fx-background-color: #FFB142;
+    -fx-translate-y: 1;
+}
+
+/* Manage Category Button (Header) */
+.manage-category-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #9CA3AF;
+    -fx-border-color: #4B5563;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+}
+.manage-category-btn:hover {
+    -fx-background-color: #374151;
+    -fx-text-fill: #E09F3E;
+    -fx-border-color: #E09F3E;
+}
+
+/* Small Delete Button (In Manage Category List) */
+.small-delete-btn {
+    -fx-background-color: #EF4444; /* Red */
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-padding: 4 8;
+    -fx-min-width: 25px;
+}
+.small-delete-btn:hover {
+    -fx-background-color: #DC2626;
+}
+
+/* --- DIALOG STYLING --- */
+.dialog-pane {
+    -fx-background-color: #23252F;
+}
+.dialog-pane .header-panel {
+    -fx-background-color: #23252F;
+    -fx-padding: 10 20;
+}
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #E09F3E; /* Amber Header */
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.dialog-pane .content {
+    -fx-background-color: #23252F;
+}
+.dialog-pane .label {
+    -fx-text-fill: #F4F6F8;
+}
+
+/* Dialog Buttons (Cancel, Save, Edit, Delete) */
+.dialog-pane .button-bar .button {
+    -fx-background-color: #374151; /* Dark Grey Base */
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-border-width: 0;
+    -fx-padding: 8 15;
+}
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #4B5563;
+}
+
+/* --- LIST VIEW --- */
+.task-list {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+}
+.task-list .list-cell:filled:selected, 
+.task-list .list-cell:filled:selected:hover {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Task Cards */
+.task-card-container {
+    -fx-background-radius: 10; /* Rounded Card */
+    -fx-padding: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 5, 0, 0, 2);
+}
+.task-list .list-cell:filled:selected .task-card-container {
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 255, 255, 0.3), 8, 0, 0, 0);
+}
+
+/* Simple Task (Blue) */
+.task-simple {
+    -fx-background-color: #506F86; 
+    -fx-border-color: #2F3C4F;      
+    -fx-border-width: 0 0 0 8; 
+}
+
+/* Deadline Task (Yellow) */
+.task-deadline {
+    -fx-background-color: #FBB040; 
+    -fx-border-color: #DE703C;     
+    -fx-border-width: 0 0 0 8; 
+}
+
+/* --- SCROLL BAR --- */
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical .thumb, .scroll-bar:horizontal .thumb {
+    -fx-background-color: #4B5563;
+    -fx-background-radius: 5;
+}
+
+/* --- COLOR PICKER --- */
+.color-picker {
+    -fx-background-color: #2F3242;
+    -fx-background-radius: 10;
+}
+.color-picker .color-picker-label .text {
+    -fx-fill: white;
+}
+
+/* --- COLOR PICKER DARK MODE OVERHAUL --- */
+
+/* 1. Tampilan Tombol Utama */
+.color-picker {
+    -fx-background-color: #2F3242; /* Background tombol gelap */
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+    -fx-text-fill: white;
+}
+
+.color-picker:hover {
+    -fx-background-color: #373A4D; /* Sedikit terang saat hover */
+    -fx-border-color: #E09F3E;
+}
+
+/* Label teks (kode warna) di dalam tombol */
+.color-picker .label {
+    -fx-text-fill: #F4F6F8;
+}
+
+/* Tombol panah kecil di kanan */
+.color-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+.color-picker .arrow-button .arrow {
+    -fx-background-color: #F4F6F8; /* Panah putih */
+}
+
+/* 2. Tampilan POPUP (Palette Window) */
+/* Ini bagian penting agar popupnya tidak putih */
+.color-palette-region {
+    -fx-background-color: #23252F; /* Background utama popup gelap */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 0);
+    -fx-padding: 10;
+}
+
+/* Background di sekitar kotak-kotak warna */
+.color-palette-region .color-picker-grid {
+    -fx-background-color: #23252F; 
+}
+
+/* Judul Section ("Standard Colors", "Custom Colors") */
+.color-palette-region .label {
+    -fx-text-fill: #9CA3AF; /* Teks abu-abu terang */
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+}
+
+/* Link "Custom Colors..." */
+.color-palette-region .hyperlink {
+    -fx-text-fill: #E09F3E; /* Warna Kuning/Amber tema */
+    -fx-underline: false;
+}
+.color-palette-region .hyperlink:hover {
+    -fx-text-fill: #FFB142;
+    -fx-underline: true;
+}
+
+/* Garis pemisah antar section */
+.color-palette-region .separator .line {
+    -fx-border-color: #4B5563; /* Garis pemisah gelap */
+    -fx-border-width: 1 0 0 0;
+    -fx-background-color: transparent;
+}
+
+/* Kotak Warna saat di-hover */
+.color-picker-grid .color-square {
+    -fx-background-radius: 3;
+}
+.color-picker-grid .color-square:hover {
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+    -fx-stroke: white;
+    -fx-stroke-width: 1;
+}
+
+/* --- CUSTOM COLOR DIALOG (Jendela Lanjutan) --- */
+/* Jika user klik "Custom Colors...", jendela ini juga harus gelap */
+.custom-color-dialog {
+    -fx-background-color: #23252F;
+}
+.custom-color-dialog .label {
+    -fx-text-fill: #F4F6F8;
+}
+.custom-color-dialog .controls-pane .separator .line {
+     -fx-border-color: #4B5563;
+}
